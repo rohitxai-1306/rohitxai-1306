@@ -42,7 +42,7 @@
 
 ## 🚀 Featured Project
 
-### HR Policy RAG
+### [HR Policy RAG](https://github.com/rohitxai-1306/hr-policy-rag)
 An HR-policy assistant that answers employee questions from company documents, with cited, grounded answers.
 
 - **Ingestion:** Azure Blob → parse → chunk → embed → Qdrant
@@ -50,6 +50,8 @@ An HR-policy assistant that answers employee questions from company documents, w
 - **Agent:** LangChain agent with retriever-as-tool, conversation memory and guardrail middleware
 - **Interfaces:** Streamlit chat UI, CLI chat and LangGraph Studio support
 - **Observability:** LangSmith tracing and structured logging
+
+👉 [View the repository](https://github.com/rohitxai-1306/hr-policy-rag)
 
 ## 📈 GitHub Stats
 
